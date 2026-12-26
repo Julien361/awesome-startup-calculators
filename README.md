@@ -15,6 +15,7 @@
 
 - [How Much to Start a Business](https://howmuchtostartabusiness.com) - Comprehensive startup cost estimator covering 100+ business types across multiple countries. Provides detailed breakdowns of initial investment, monthly operating costs, and time-to-profitability estimates.
 - [SBA Startup Cost Estimator](https://www.sba.gov) - US Small Business Administration guide to estimating startup costs.
+- [SmartBizCalc](https://smartbizcalc.com/startup-cost-calculator) - Free US startup cost calculator with 770+ companion business calculators covering self-employment tax, payroll, 1099 vs W-2, break-even analysis, profit margins, S-corp savings, and contractor pricing. No sign-up required.
 - [Bpifrance Business Simulator](https://bpifrance-creation.fr) - French public investment bank startup simulation tools.
 
 ## Business Plan Tools
@@ -32,18 +33,11 @@
 
 ### United States
 - [SCORE Financial Projections Template](https://www.score.org) - Free templates from SCORE mentors.
+- [SmartBizCalc Break-Even Calculator](https://smartbizcalc.com/break-even-calculator) - Free break-even analysis tool for US small businesses: units, revenue, and margin calculation with industry benchmarks.
 
 ### France
 - [Chambre de Commerce et d'Industrie](https://www.cci.fr) - French CCI business creation resources.
 - [Autoentrepreneur.urssaf.fr](https://autoentrepreneur.urssaf.fr) - Official micro-entrepreneur platform.
 
 ### United Kingdom
-- [GOV.UK Business Finance Support](https://www.gov.uk/business-finance-support) - UK government business support finder.
-
-## Contributing
-
-Contributions welcome! Please read the [contribution guidelines](CONTRIBUTING.md) first.
-
-## License
-
-CC0
+- [GOV.UK Business Finance Support](https://www.gov.uk/business-finance-support) - UK government business finance support finder.
